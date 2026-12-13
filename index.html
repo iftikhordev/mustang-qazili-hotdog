@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustang Qazili Hotdog — Tez va Mazali Fast Food Servisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <!-- Yuqori navigatsiya -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <img src="images/logo.png" alt="Mustang Qazili Hotdog logotipi" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">MUSTANG</span>
+          <span class="brand-sub">Qazili Hotdog</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">Bosh sahifa</a>
+        <a href="#menu" class="nav-link">Menyu</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Kun va tun rejimini almashtirish" title="Kun / Tun rejimi">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+          <span class="theme-label" id="themeLabel">Kun</span>
+        </button>
+        <button class="cart-btn" id="cartOpenBtn" type="button" aria-label="Savatni ochish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span>Savat</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bosh sahifa: Hero Carousel -->
+  <section class="hero" id="hero">
+    <div class="carousel" id="heroCarousel">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Slayd 1 -->
+        <article class="carousel-slide active">
+          <img src="images/qazi-hotdog.jpg" alt="Mustang Qazili Hotdog" class="slide-bg" />
+          <div class="slide-overlay"></div>
+          <div class="container slide-content">
+            <span class="hero-pill">Servis xizmat ko‘rsatish • Jomboy</span>
+            <h1 class="hero-title">MUSTANG <span>QAZILI HOTDOG</span></h1>
+            <p class="hero-desc">
+              Milliy qazi lazzati va zamonaviy fast-food uslubining betakror uyg‘unligi.
+              Issiq, to‘yimli va tezkor xizmat bilan har bir luqmadan zavqlaning.
+            </p>
+            <div class="hero-cta">
+              <a href="#menu" class="btn btn-primary">Menyuni ko‘rish</a>
+              <a href="tel:+998945710853" class="btn btn-outline">Qo‘ng‘iroq qilish</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slayd 2 -->
+        <article class="carousel-slide">
+          <img src="images/burger.jpg" alt="Mustang Cheeseburger" class="slide-bg" />
+          <div class="slide-overlay"></div>
+          <div class="container slide-content">
+            <span class="hero-pill">Olovda pishirilgan ta’m</span>
+            <h2 class="hero-title">SHIRALI <span>CHEESEBURGER</span></h2>
+            <p class="hero-desc">
+              Barra go‘sht kotleti, erigan cheddar pishlog‘i va maxsus souslar bilan
+              tayyorlangan haqiqiy burger ishqibozlari tanlovi.
+            </p>
+            <div class="hero-cta">
+              <a href="#menu" class="btn btn-primary">Buyurtma berish</a>
+              <a href="#about" class="btn btn-outline">Biz haqimizda</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slayd 3 -->
+        <article class="carousel-slide">
+          <img src="images/combo.jpg" alt="Mustang Kombo Set" class="slide-bg" />
+          <div class="slide-overlay"></div>
+          <div class="container slide-content">
+            <span class="hero-pill">Do‘stlar va oila uchun</span>
+            <h2 class="hero-title">MAZZALI <span>ASARTI &amp; SETLAR</span></h2>
+            <p class="hero-desc">
+              Salatli, qazili, katletli, shashlikli hotdoglar va chicken burger —
+              yo‘l-yo‘lakay ham, joyida ham ajoyib tanlov.
+            </p>
+            <div class="hero-cta">
+              <a href="#menu" class="btn btn-primary">Menyuni tanlash</a>
+              <a href="#contact" class="btn btn-outline">Manzilimiz</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Karusel boshqaruvi -->
+      <button class="carousel-arrow prev" id="prevSlide" type="button" aria-label="Oldingi slayd">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="carousel-arrow next" id="nextSlide" type="button" aria-label="Keyingi slayd">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <div class="carousel-dots" id="carouselDots">
+        <button class="dot active" type="button" data-index="0" aria-label="1-slayd"></button>
+        <button class="dot" type="button" data-index="1" aria-label="2-slayd"></button>
+        <button class="dot" type="button" data-index="2" aria-label="3-slayd"></button>
+      </div>
+      <div class="carousel-progress"><span id="carouselProgressBar"></span></div>
+    </div>
+  </section>
+
+  <!-- Afzalliklar -->
+  <section class="highlights">
+    <div class="container highlights-grid">
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">🔥</div>
+        <div>
+          <h3>Halol va Barra Masalliqlar</h3>
+          <p>Har kuni yangi tayyorlanadigan qazi, yumshoq bulochka va sarxil sabzavotlar.</p>
+        </div>
+      </div>
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">⚡</div>
+        <div>
+          <h3>Tezkor Servis Xizmati</h3>
+          <p>Toshkent–Samarqand yo‘li bo‘yida kutib qolmasdan issiq taom olish imkoniyati.</p>
+        </div>
+      </div>
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">⭐</div>
+        <div>
+          <h3>Mustang Maxsus Retsepti</h3>
+          <p>O‘ziga xos souslar va boy ta’m uyg‘unligi bilan unutilmas fast-food tajribasi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menyu bo'limi -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">TAOMNOMA</span>
+        <h2 class="section-title">Bizning <span>Menyu</span></h2>
+        <p class="section-sub">
+          Yoqtirgan taomingizni tanlang va savatga qo‘shing. (Ko‘rsatilgan narxlar namuna sifatida berilgan — buyurtma chog‘ida operator bilan aniqlashtiriladi.)
+        </p>
+      </div>
+
+      <div class="menu-filters reveal" id="menuFilters">
+        <button class="filter-btn active" type="button" data-category="all">Barchasi (7)</button>
+        <button class="filter-btn" type="button" data-category="hotdog">Hotdoglar</button>
+        <button class="filter-btn" type="button" data-category="asarti">Asarti</button>
+        <button class="filter-btn" type="button" data-category="burger">Burgerlar</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- Biz haqimizda -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="logo-showcase">
+          <img src="images/logo.png" alt="Mustang Qazili Hotdog brend belgisi" />
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="section-tag">BIZ HAQIMIZDA</span>
+        <h2 class="section-title">Mustang Qazili Hotdog — <span>Sifat va Tezlik</span></h2>
+        <p class="about-lead">
+          Bizning faoliyat turimiz — mijozlarga yuqori darajadagi <strong>servis xizmat ko‘rsatish</strong> va har bir mehmonni mazali, issiq taomlar bilan xursand qilishdir.
+        </p>
+        <p class="about-text">
+          Samarqand viloyati, Jomboy tumani, Toshkent–Samarqand yo‘li ko‘chasi, 172-uyda joylashgan maskanimizda milliy an’anaviy qazi ta’mini zamonaviy fast-food standartlari bilan birlashtirdik. Yo‘lovchilar, oilalar va do‘stlar davrasi uchun har doim sifatli xizmat ko‘rsatamiz.
+        </p>
+        <div class="about-badges">
+          <div class="about-badge">
+            <strong>Faoliyat turi</strong>
+            <span>Servis xizmat ko‘rsatish</span>
+          </div>
+          <div class="about-badge">
+            <strong>Joylashuv</strong>
+            <span>Jomboy, Toshkent–Samarqand yo‘li</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ijtimoiy tarmoqlar va Aloqa -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">ALOQA VA TARMOQLAR</span>
+        <h2 class="section-title">Biz bilan <span>Bog‘laning</span></h2>
+        <p class="section-sub">Buyurtma berish, savollar yoki hamkorlik uchun istalgan qulay usulda murojaat qiling.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="tel:+998945710853" class="contact-card reveal">
+          <div class="contact-icon phone">📞</div>
+          <h3>Telefon raqam 1</h3>
+          <p class="contact-value">+998 94 571 08 53</p>
+          <span class="contact-action">Qo‘ng‘iroq qilish →</span>
+        </a>
+
+        <a href="tel:+998777207371" class="contact-card reveal">
+          <div class="contact-icon phone">📱</div>
+          <h3>Telefon raqam 2</h3>
+          <p class="contact-value">+998 77 720 73 71</p>
+          <span class="contact-action">Qo‘ng‘iroq qilish →</span>
+        </a>
+
+        <a href="https://t.me/Mustang_qazili_hotdog" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+          <div class="contact-icon telegram">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          </div>
+          <h3>Telegram</h3>
+          <p class="contact-value">@Mustang_qazili_hotdog</p>
+          <span class="contact-action">Kanalga o‘tish →</span>
+        </a>
+
+        <a href="https://instagram.com/Mustang_qazili_hotdog" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+          <div class="contact-icon instagram">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+          <h3>Instagram</h3>
+          <p class="contact-value">@Mustang_qazili_hotdog</p>
+          <span class="contact-action">Sahifani ochish →</span>
+        </a>
+      </div>
+
+      <div class="address-banner reveal">
+        <div class="address-pin">📍</div>
+        <div>
+          <h3>Bizning manzil</h3>
+          <p>Samarqand viloyati, Jomboy, Toshkent-Samarqand Yoʻli koʻchasi, 172-uy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Mustang Qazili Hotdog" class="footer-logo" />
+        <div>
+          <strong>Mustang Qazili Hotdog</strong>
+          <p>Servis xizmat ko‘rsatish • Samarqand viloyati, Jomboy</p>
+        </div>
+      </div>
+      <div class="footer-socials">
+        <a href="https://t.me/Mustang_qazili_hotdog" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://instagram.com/Mustang_qazili_hotdog" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="tel:+998945710853">+998 94 571 08 53</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savat (Cart Drawer) -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Sizning savatingiz</h3>
+      <button class="cart-close" id="cartCloseBtn" type="button" aria-label="Yopish">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Taxminiy summa:</span>
+        <strong id="cartTotal">0 so‘m</strong>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn" type="button">Buyurtmani rasmiylashtirish</button>
+    </div>
+  </aside>
+
+  <!-- Buyurtma tasdiqlash modali -->
+  <div class="modal-backdrop" id="orderModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Yopish">✕</button>
+      <h3>Buyurtma tayyor!</h3>
+      <p class="modal-desc">Tanlangan taomlarni tasdiqlash uchun qo‘ng‘iroq qiling yoki Telegram orqali yuboring:</p>
+      <div class="modal-summary" id="modalSummary"></div>
+      <div class="modal-actions">
+        <a href="tel:+998945710853" class="btn btn-primary btn-full">📞 +998 94 571 08 53 ga qo‘ng‘iroq</a>
+        <a href="https://t.me/Mustang_qazili_hotdog" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">✈️ Telegram orqali yozish</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast xabar -->
+  <div class="toast" id="toast"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
